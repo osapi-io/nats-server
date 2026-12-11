@@ -6,7 +6,7 @@ replace github.com/osapi-io/nats-server => ../../
 
 require (
 	github.com/nats-io/nats-server/v2 v2.15.3
-	github.com/nats-io/nkeys v0.4.17
+	github.com/nats-io/nkeys v0.4.18
 	github.com/osapi-io/nats-server v0.0.0-00010101000000-000000000000
 )
 
